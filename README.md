@@ -1,6 +1,6 @@
-# WhatsApp CRM WhatsApp AI Automation Platform
+# WhatsApp AI CRM Platform
 
-**Enterprise-grade WhatsApp orchestration system for WhatsApp CRMs**
+**Enterprise-grade WhatsApp orchestration system for multi-number business communication**
 
 ## Overview
 
@@ -27,7 +27,7 @@ Customer → WhatsApp → BSP (Interakt/Meta) → Webhook → Backend → Databa
 ## Project Structure
 
 ```
-WhatsApp CRMFashion/
+whatsapp-ai-crm/
 ├── backend/
 │   ├── Controllers/          # API endpoints
 │   ├── Services/             # Business logic
@@ -65,7 +65,7 @@ sqlcmd -S localhost -i database/scripts/00-FRESH-DATABASE-SETUP.sql
 This creates:
 - 19 users (2 HODs + 4 Managers + 13 CRRs)
 - Teams structure
-- AI prompts with WhatsApp CRMs brand knowledge
+- AI prompts with business brand knowledge
 - Demo WhatsApp sessions
 
 ### 2. Configure Backend
@@ -75,7 +75,7 @@ Update `backend/appsettings.json`:
 ```json
 {
   "ConnectionStrings": {
-    "DefaultConnection": "Server=YOUR_SERVER;Database=WhatsApp CRM;..."
+    "DefaultConnection": "Server=YOUR_SERVER;Database=whatsapp_crm;..."
   },
   "OpenAI": {
     "ApiKey": "sk-your-actual-openai-key",

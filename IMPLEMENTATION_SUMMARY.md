@@ -109,12 +109,12 @@ The backend is currently running and needs to be stopped to rebuild.
 Execute the SQL migration to add Phone and TeamId columns:
 ```sql
 -- Run this in SQL Server Management Studio or Azure Data Studio
--- File: E:\WhatsApp CRMFashion\database\migrations\003_add_phone_teamid_to_users.sql
+-- File: your-project-path\database\migrations\003_add_phone_teamid_to_users.sql
 ```
 
 ### 3. Rebuild & Restart Backend
 ```bash
-cd E:\WhatsApp CRMFashion\backend
+cd your-project-path\backend
 dotnet build
 dotnet run
 ```
@@ -335,18 +335,18 @@ Execute BOTH migrations in SQL Server (in order):
 
 **Migration 1** (if not already run):
 ```bash
-# File: E:\WhatsApp CRMFashion\database\migrations\003_add_phone_teamid_to_users.sql
+# File: your-project-path\database\migrations\003_add_phone_teamid_to_users.sql
 ```
 
 **Migration 2** (NEW - REQUIRED):
 ```bash
-# File: E:\WhatsApp CRMFashion\database\migrations\004_add_managerid_to_users.sql
+# File: your-project-path\database\migrations\004_add_managerid_to_users.sql
 ```
 
 ### Step 2: Rebuild Backend
 
 ```bash
-cd E:\WhatsApp CRMFashion\backend
+cd your-project-path\backend
 dotnet build
 dotnet run
 ```
@@ -674,7 +674,7 @@ DROP TABLE TeamMembers;
 Execute migration 004 in SQL Server (if not already run):
 
 ```bash
-# File: E:\WhatsApp CRMFashion\database\migrations\004_add_managerid_to_users.sql
+# File: your-project-path\database\migrations\004_add_managerid_to_users.sql
 ```
 
 This adds `Users.ManagerId` for the hierarchical reporting structure.
@@ -682,7 +682,7 @@ This adds `Users.ManagerId` for the hierarchical reporting structure.
 ### Step 2: Rebuild Backend
 
 ```bash
-cd E:\WhatsApp CRMFashion\backend
+cd your-project-path\backend
 dotnet build
 dotnet run
 ```
@@ -690,7 +690,7 @@ dotnet run
 ### Step 3: Rebuild Frontend
 
 ```bash
-cd E:\WhatsApp CRMFashion\frontend
+cd your-project-path\frontend
 npm run dev
 ```
 
@@ -875,7 +875,7 @@ Edit `backend/appsettings.json`:
 
 ```bash
 # Terminal 1: Start backend
-cd e:\WhatsApp CRMFashion\backend
+cd your-project-path\backend
 dotnet run
 
 # Terminal 2: ngrok (if not already running)
